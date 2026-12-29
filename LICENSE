@@ -1,21 +1,23 @@
-MIT License
+Nutzungsbedingungen – RSS Grabber
 
-Copyright (c) 2026 Nico Schubert
+Copyright (c) 2011–2026 Nico Schubert, SchubertMedia
+https://www.php-space.info
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Nutzung
+   Sie dürfen den RSS Grabber kostenlos auf Ihren Websites
+   einsetzen und für Ihre Zwecke verändern.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Copyright-Hinweis
+   Der Hinweis „Script by PHP-Space.info“ mit Link unter dem Titel und die
+   Hinweise in den Dateiköpfen und im Quelltext der Seiten müssen erhalten
+   bleiben, auch in einer veränderten Fassung.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Version ohne Copyright-Hinweis
+   Den Copyright-Hinweis dürfen Sie nur entfernen, wenn Sie die
+   kostenpflichtige Premium-Version erworben haben. Sie gilt für eine
+   Domain und ist hier erhältlich:
+   https://www.php-space.info/script-erweiterung-bestellen/
+
+4. Haftung
+   Das Script wird ohne Gewähr bereitgestellt. Für Schäden, die durch die
+   Benutzung des Scripts entstehen, übernehmen wir keine Haftung.
