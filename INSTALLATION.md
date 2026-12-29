@@ -127,27 +127,7 @@ Die bereits abgerufenen Beiträge des Feeds verschwinden damit aus der Anzeige.
 - Die Seite über `https` betreiben, sonst geht das Passwort im Klartext über die
   Leitung.
 
-## 7. Installation per Docker (Entwicklung)
-
-Für lokale Entwicklung liegt eine fertige Umgebung unter `.docker/` bereit
-(Web, Datenbank, Mailpit, phpMyAdmin):
-
-```bash
-cd .docker
-docker compose up -d --build
-```
-
-| Dienst     | URL                    |
-|------------|------------------------|
-| Anwendung  | http://localhost:8340  |
-| phpMyAdmin | http://localhost:8341  |
-| Mailpit    | http://localhost:8342  |
-
-Die Datenbank wird über `.docker/init.sql` automatisch eingerichtet
-(inkl. Admin-Zugang `admin`/`admin`); `inc/config.php` ist vorkonfiguriert.
-Details: [`.docker/README.md`](.docker/README.md).
-
-## 8. Fehlerbehebung
+## 7. Fehlerbehebung
 
 | Problem                          | Ursache / Lösung                              |
 |----------------------------------|-----------------------------------------------|
