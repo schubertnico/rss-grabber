@@ -1,4 +1,4 @@
-# RSS Grabber free v3.0
+# RSS Grabber free v3.01
 
 Ein schlankes PHP-Skript, das RSS-2.0- und Atom-Feeds einliest, deren Beiträge
 in einer MySQL-Datenbank speichert und anzeigt.
@@ -112,14 +112,14 @@ Anwendung – und bildet jeweils den Inhaltsbereich ab.
 docker run --rm --network rss-grabber_rss-grabber-network \
   -e BASE_URL=http://web -v "$PWD:/work" -w /work \
   mcr.microsoft.com/playwright:v1.50.0-noble \
-  bash -c "node build/screenshots.mjs 3.0"
+  bash -c "node build/screenshots.mjs 3.01"
 ```
 
 ## Dokumentation
 
-- [`INSTALLATION.md`](INSTALLATION.md) – **Installationsanleitung (v3.0)**
-- `Installationsanleitung_3.0.pdf` – dieselbe Anleitung als bebildertes PDF
-- [`CHANGELOG.md`](CHANGELOG.md) – Release Notes (v3.0.0)
+- [`INSTALLATION.md`](INSTALLATION.md) – **Installationsanleitung (v3.01)**
+- `Installationsanleitung_3.01.pdf` – dieselbe Anleitung als bebildertes PDF
+- [`CHANGELOG.md`](CHANGELOG.md) – Release Notes (v3.0.1)
 - [`docs/SPECS.md`](docs/SPECS.md) – Spezifikation der Modernisierung
 - [`docs/PLAN.md`](docs/PLAN.md) – Umsetzungsplan
 - [`docs/SPECS-RELEASE-3.0.md`](docs/SPECS-RELEASE-3.0.md) – Abschluss des Release 3.0

@@ -1,11 +1,11 @@
 <?php
 /**
  * -----------------------------------------
- * RSS Grabber free v3.0 - 2026-06-14
+ * RSS Grabber free v3.01 - 2026-12-31
  * -----------------------------------------
  * @copyright Copyright 2011, Schubertmedia/Nico Schubert
  * @link http://www.php-space.info/rss-grabber/ - Dokumentation und Informationen rund um das PHP Script.
- * @version free v3.0 (PHP 8.5)
+ * @version free v3.01 (PHP 8.5)
  *
  * Das Script darf kostenlos verwendet werden. Es müssen aber alle Copyright Hinweise erhalten bleiben.
  * Für einen einmaligen Betrag von 9,95 EUR erhalten Sie die Premium-Version. In der Premium-Version sind keine
@@ -39,11 +39,11 @@ if($_POST['senden']==1){
 	$config="<?php
 	/**
 	 * -----------------------------------------
-	 * RSS Grabber free v3.0 - 2026-06-14
+	 * RSS Grabber free v3.01 - 2026-12-31
 	 * -----------------------------------------
 	 * @copyright Copyright 2011, Schubertmedia/Nico Schubert
 	 * @link http://www.php-space.info/rss-grabber/ - Dokumentation und Informationen rund um das PHP Script.
-	 * @version free v3.0 (PHP 8.5)
+	 * @version free v3.01 (PHP 8.5)
 	 * @abstract
 	 * Das Script darf kostenlos verwendet werden. Es müssen aber alle Copyright Hinweise erhalten bleiben.
      * Für einen einmaligen Betrag von 9,95 EUR erhalten Sie die Premium Version. In der Premium Version sind keine
@@ -57,7 +57,7 @@ if($_POST['senden']==1){
 	/*
 	 * Script Version
 	 * */
-	\$script_version='3.0';
+	\$script_version='3.01';
 	/*
 	 * Bitte hinterlegen Sie hier die
 	 * Mysql Datenbankdaten.
@@ -158,13 +158,16 @@ if($_POST['senden']==1){
 				// Default-Admin (admin / admin) anlegen, falls noch keiner existiert.
 				$adminHash = '$2y$12$u7JQc1MKJTjjJBY7e6Y61uWg4Sy4MxxvFKpnpen1.mlUQ1PaINhTm';
 				@mysqli_query($link, "INSERT INTO `admin` (`username`,`password_hash`) SELECT 'admin','".$adminHash."' WHERE NOT EXISTS (SELECT 1 FROM `admin` WHERE `username`='admin');");
-				$sql_delete="DELETE FROM `feeds`;";
-				@mysqli_query($link, $sql_delete);
-				$sql="INSERT INTO `feeds` (`id`, `feed_url`, `url`, `check`, `last_check`, `last_status`) VALUES
-				(1, 'https://www.php-space.info/feed.xml', 'https://www.php-space.info/php/space/news.php', 1, 0, ''),
-				(2, 'https://www.php-space.info/script_feed.xml', 'https://www.php-space.info/scripte/', 1, 0, ''),
-				(3, 'https://www.php-space.info/tutorial_feed.xml', 'https://www.php-space.info/php-tutorials/', 1, 0, '');";
-				$result = @mysqli_query($link, $sql);
+				// Beispiel-Feeds nur in eine leere Tabelle eintragen. Beim Umstieg von einer älteren Version
+				// stehen hier schon die Feeds des Betreibers, und die müssen erhalten bleiben.
+				$result = @mysqli_query($link, "SELECT 1 FROM `feeds` LIMIT 1");
+				if ($result instanceof mysqli_result && mysqli_num_rows($result) === 0) {
+				   $sql="INSERT INTO `feeds` (`feed_url`, `url`, `check`, `last_check`, `last_status`) VALUES
+				   ('https://www.php-space.info/feed.xml', 'https://www.php-space.info/php/space/news.php', 1, 0, ''),
+				   ('https://www.php-space.info/script_feed.xml', 'https://www.php-space.info/scripte/', 1, 0, ''),
+				   ('https://www.php-space.info/tutorial_feed.xml', 'https://www.php-space.info/php-tutorials/', 1, 0, '');";
+				   $result = @mysqli_query($link, $sql);
+				}
 				if (!$result) {
 				   $fehler .='- Es konnten keine Eintr&auml;ge in der Datenbank Tabelle "feeds" angelegt werden.<br>';
 				}
@@ -189,7 +192,7 @@ if($_POST['senden']==1){
 	}
 }
 if($fehler == "" && @file_exists('../inc/config.php')){
-   $fehler.= "- Es gibt schon die Datei: \"config.php\". Beachten Sie beim Ausführen der Installationsroutine, dass diese Datei überschrieben wird! <br>";
+   $fehler.= "- Es gibt schon die Datei: \"config.php\". Beachten Sie beim Ausführen der Installationsroutine, dass diese Datei überschrieben wird! Ihre eingetragenen Feeds und Beiträge bleiben erhalten. <br>";
 }
 $dir=$_SERVER["DOCUMENT_ROOT"].dirname ($_SERVER['PHP_SELF']).'/';
 $dir=str_replace("/install/","",$dir);
@@ -199,7 +202,7 @@ $ausgabe = '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http
 $ausgabe.= '<html xmlns="http://www.w3.org/1999/xhtml">';
 $ausgabe.= '<head>';
 $ausgabe.= '<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />';
-$ausgabe.= '<title>Installationsroutine von RSS Grabber free v3.0</title>';
+$ausgabe.= '<title>Installationsroutine von RSS Grabber free v3.01</title>';
 $ausgabe.= '<link rel="stylesheet" href="../css/styles.css" type="text/css" media="screen" />';
 $ausgabe.= '</head>';
 $ausgabe.= '<body>';
@@ -210,7 +213,7 @@ if ($erfolgreich!='' && version_compare(PHP_VERSION,'8.5')>=0) {
     $ausgabe.= '<input type="hidden" name="senden"  value="1">';
     $ausgabe.= '<table class="layout">';
     $ausgabe.= '	<tr>';
-    $ausgabe.= '		<td colspan="2"><b>Installationsroutine von RSS Grabber free v3.0</b></td>';
+    $ausgabe.= '		<td colspan="2"><b>Installationsroutine von RSS Grabber free v3.01</b></td>';
     $ausgabe.= '	</tr>';
     $ausgabe.= '	<tr>';
     $ausgabe.= '		<td colspan="2">Bitte f&uuml;llen Sie das Formular vollst&auml;ndig aus.</td>';

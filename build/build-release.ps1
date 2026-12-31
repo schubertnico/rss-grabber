@@ -18,7 +18,7 @@
 
 .PARAMETER Version
     Optionale Versionsbezeichnung fuer den Dateinamen. Standard: aus
-    inc/config.php ($script_version), Fallback "3.0".
+    inc/config.php ($script_version), Fallback "3.01".
 
 .PARAMETER Tag
     Erzeugt nach dem Build einen annotierten Git-Tag in SemVer-Form
@@ -37,7 +37,7 @@ $ErrorActionPreference = "Stop"
 $root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 
 # --- Version ermitteln ---
-$ver = "3.0"
+$ver = "3.01"
 $cfgPath = Join-Path $root "inc\config.php"
 if (Test-Path $cfgPath) {
     $cfg = Get-Content $cfgPath -Raw
@@ -47,7 +47,8 @@ if ($Version) { $ver = $Version }
 
 # SemVer-Form (X.Y.Z) fuer den Git-Tag ableiten; der ZIP-Name nutzt die
 # (ggf. kuerzere) Anzeige-Version.
-$semverParts = @($ver -split '\.')
+# "3.01" ist die erste Korrektur von 3.0 und ergibt 3.0.1, nicht 3.01.0.
+$semverParts = @(($ver -replace '^(\d+)\.0(\d)$', '$1.0.$2') -split '\.')
 while ($semverParts.Count -lt 3) { $semverParts += '0' }
 $semver = ($semverParts[0..2]) -join '.'
 

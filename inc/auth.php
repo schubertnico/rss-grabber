@@ -2,7 +2,7 @@
 /**
  * Authentifizierung & CSRF-Schutz fuer den RSS-Grabber-Verwaltungsbereich.
  *
- * @version free v3.0 (PHP 8.5)
+ * @version free v3.01 (PHP 8.5)
  */
 
 // Öffentliche Seiten (ausgabe.php, premium-version.php) binden diese Datei

@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>RSS Grabber v3.0 – Installationsanleitung</title>
+<title>RSS Grabber v3.01 – Installationsanleitung</title>
 <style>
   * { box-sizing: border-box; }
   body { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
@@ -43,7 +43,7 @@
 
 <div class="header">
   <div class="left">
-    <div class="title">RSS Grabber v3.0</div>
+    <div class="title">RSS Grabber v3.01</div>
     <div class="subtitle">Installationsanleitung sowie allgemeine Tipps</div>
   </div>
   <div class="right">
@@ -62,8 +62,8 @@
 
 <hr>
 
-<div class="meta">Datum: 22.09.2026</div>
-<div class="meta">Version der RSS Grabber: v3.0</div>
+<div class="meta">Datum: 31.12.2026</div>
+<div class="meta">Version der RSS Grabber: v3.01</div>
 <div class="meta">Autor des Scripts: Nico Schubert / SchubertMedia</div>
 <div class="meta">URL: https://www.php-space.info/rss-grabber/</div>
 
@@ -73,6 +73,12 @@ nutzen um sich auf dem Laufenden in verschiedenen Themengebiete zu halten. Die
 Verwaltung und Verwendung von RSS Grabber ist sehr einfach. F&uuml;r die Installation von
 RSS Grabber ben&ouml;tigen sie kein gro&szlig;es Fachwissen und k&ouml;nnen dies auch als Laie
 umsetzen.</p>
+
+<div class="section-title">Das ist neu in der Version 3.01</div>
+<p>Die Installationsroutine l&auml;sst vorhandene Feeds jetzt stehen. In der Version 3.0
+l&ouml;schte sie beim Umstieg von der Version 2.0 alle eingetragenen Feeds und legte
+stattdessen drei Beispiel-Feeds an. Die Beispiele tr&auml;gt sie nur noch ein, wenn die
+Tabelle <code>feeds</code> leer ist.</p>
 
 <div class="section-title">Das ist neu in der Version 3.0</div>
 <p>Die Version 3.0 ist eine gr&uuml;ndliche &Uuml;berarbeitung der Fassung von 2022. Wer von der
@@ -141,7 +147,7 @@ angepasst. Nat&uuml;rlich l&auml;uft das Script auch auf anderen Webhosting-Anbi
 </ol>
 
 <figure>
-  <img src="../Screenshots/v3.0/08-installation.png" alt="Formular der Installationsroutine">
+  <img src="../Screenshots/v3.01/08-installation.png" alt="Formular der Installationsroutine">
   <figcaption>Abbildung 1: Die Installationsroutine fragt die Datenbankdaten und vier
   Einstellungen ab. &bdquo;Feeds pro Aktualisierung&ldquo; begrenzt, wie viele Feeds ein
   Synchronisierungslauf abholt; der Wert 10 ist f&uuml;r die meisten Webspaces passend.</figcaption>
@@ -157,7 +163,7 @@ angepasst. Nat&uuml;rlich l&auml;uft das Script auch auf anderen Webhosting-Anbi
 </ol>
 
 <figure>
-  <img src="../Screenshots/v3.0/01-login.png" alt="Anmeldeformular des Verwaltungsbereichs">
+  <img src="../Screenshots/v3.01/01-login.png" alt="Anmeldeformular des Verwaltungsbereichs">
   <figcaption>Abbildung 2: Neu in der Version 3.0 &ndash; der Verwaltungsbereich ist durch
   eine Anmeldung gesch&uuml;tzt.</figcaption>
 </figure>
@@ -215,7 +221,7 @@ mit dem orangefarbenen RSS-Symbol verlinkt. Das Script erkennt selbst, ob es sic
 einen RSS-2.0- oder einen Atom-Feed handelt.</p>
 
 <figure>
-  <img src="../Screenshots/v3.0/04-feed-hinzufuegen.png" alt="Formular zum Eintragen eines neuen Feeds">
+  <img src="../Screenshots/v3.01/04-feed-hinzufuegen.png" alt="Formular zum Eintragen eines neuen Feeds">
   <figcaption>Abbildung 3: Ein neuer Feed braucht nur zwei Adressen.</figcaption>
 </figure>
 
@@ -224,7 +230,7 @@ Die Seite arbeitet die eingetragenen Feeds nacheinander ab und meldet, was sie g
 hat. Wie viele Feeds ein Lauf abholt, haben Sie bei der Installation festgelegt.</p>
 
 <figure>
-  <img src="../Screenshots/v3.0/06-feeds-synchronisieren.png" alt="Seite zum Synchronisieren der Feeds">
+  <img src="../Screenshots/v3.01/06-feeds-synchronisieren.png" alt="Seite zum Synchronisieren der Feeds">
   <figcaption>Abbildung 4: Die Synchronisierung l&auml;uft im Hintergrund ab, die Seite
   bleibt bedienbar.</figcaption>
 </figure>
@@ -235,7 +241,7 @@ der Seite scrollen. Diese Seite ist die einzige, die auch ohne Anmeldung erreich
 ist &ndash; sie ist f&uuml;r Ihre Besucher gedacht.</p>
 
 <figure>
-  <img src="../Screenshots/v3.0/02-ausgabe-beitraege.png" alt="Anzeige der gesammelten Beitr&auml;ge">
+  <img src="../Screenshots/v3.01/02-ausgabe-beitraege.png" alt="Anzeige der gesammelten Beitr&auml;ge">
   <figcaption>Abbildung 5: Die Beitragsanzeige l&auml;dt beim Scrollen selbstt&auml;tig nach.</figcaption>
 </figure>
 
@@ -245,7 +251,7 @@ Eintrag. Steht bei einem Feed dauerhaft ein Fehler, pr&uuml;fen Sie die hinterle
 Feed-Adresse im Browser.</p>
 
 <figure>
-  <img src="../Screenshots/v3.0/03-feeds-verwalten.png" alt="&Uuml;bersicht der eingetragenen Feeds">
+  <img src="../Screenshots/v3.01/03-feeds-verwalten.png" alt="&Uuml;bersicht der eingetragenen Feeds">
   <figcaption>Abbildung 6: Die Feed-&Uuml;bersicht mit Zeitpunkt und Ergebnis des letzten
   Laufs.</figcaption>
 </figure>
@@ -274,8 +280,8 @@ synchronisieren kann die Premium-Version, die au&szlig;erdem ohne Copyright-Hinw
       und <code>java/jquery-1.4.2.min.js</code> werden nicht mehr gebraucht und sollten
       vom Server gel&ouml;scht werden.</li>
   <li><strong>Rufen Sie <code>install/</code> erneut auf</strong> und geben Sie dieselben
-      Datenbankdaten wie bisher an. Vorhandene Tabellen bleiben erhalten, die neue
-      Tabelle <code>admin</code> f&uuml;r die Anmeldung kommt hinzu.</li>
+      Datenbankdaten wie bisher an. Ihre Feeds und Beitr&auml;ge bleiben erhalten, die
+      neue Tabelle <code>admin</code> f&uuml;r die Anmeldung kommt hinzu.</li>
   <li><strong>Stellen Sie die Datenbank auf <code>utf8mb4</code> um</strong>, falls sie
       noch auf <code>latin1</code> l&auml;uft. Neue Beitr&auml;ge speichert die Version 3.0
       korrekt; bereits vorhandene Beitr&auml;ge mit falsch abgelegten Umlauten werden dadurch
@@ -285,6 +291,12 @@ synchronisieren kann die Premium-Version, die au&szlig;erdem ohne Copyright-Hinw
   <li><strong>L&ouml;schen Sie das Verzeichnis <code>install</code></strong> und &auml;ndern Sie
       das Standardpasswort.</li>
 </ol>
+
+<div class="section-title">Umstieg von der Version 3.0 auf 3.01</div>
+<p>Laden Sie die neuen Dateien hoch und &uuml;berschreiben Sie die alten. Den Ordner
+<code>install</code> lassen Sie dabei weg, die Installationsroutine brauchen Sie nicht. Ihre
+<code>inc/config.php</code> ist nicht im Paket und bleibt erhalten, an der Datenbank &auml;ndert
+sich nichts.</p>
 
 <div class="section-title">Nach der Installation an die Sicherheit denken</div>
 <ul>

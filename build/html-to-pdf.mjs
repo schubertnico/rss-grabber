@@ -3,7 +3,7 @@
  * Playwright-Umgebung vorhandenen Chromium.
  *
  * Aufruf (im Playwright-Image, Projekt nach /work gemountet):
- *   node build/html-to-pdf.mjs build/installation-anleitung.html Installationsanleitung_3.0.pdf
+ *   node build/html-to-pdf.mjs build/installation-anleitung.html Installationsanleitung_3.01.pdf
  */
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';

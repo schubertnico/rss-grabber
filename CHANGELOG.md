@@ -3,6 +3,20 @@
 Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/).
 
+## [3.0.1] – 2026-12-31
+
+Anzeige-Version 3.01.
+
+### Behoben
+- **Die Installationsroutine löscht keine Feeds mehr.** Beim Umstieg von der
+  Version 2.0 rät die Anleitung, `install/` erneut aufzurufen. Dabei leerte die
+  Routine die Tabelle `feeds` und trug drei Beispiel-Feeds ein. Die Beispiele
+  kommen jetzt nur noch in eine leere Tabelle, vorhandene Feeds und Beiträge
+  bleiben erhalten.
+
+### Geändert
+- Installationsanleitung: eigener Abschnitt zum Umstieg von 3.0 auf 3.01.
+
 ## [3.0.0] – 2026-09-22
 
 Große Modernisierung der Free-Version: lauffähig unter **PHP 8.5**, durchgängiges

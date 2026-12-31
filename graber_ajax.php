@@ -3,11 +3,11 @@
 /** @var mixed $anzahl_grabber_pro_lauf */
 /**
  * -----------------------------------------
- * RSS Grabber free v3.0 - 2026-06-14
+ * RSS Grabber free v3.01 - 2026-12-31
  * -----------------------------------------
  * @copyright Copyright 2011, Schubertmedia/Nico Schubert
  * @link http://www.php-space.info/rss-grabber/ - Dokumentation und Informationen rund um das PHP Script.
- * @version free v3.0 (PHP 8.5)
+ * @version free v3.01 (PHP 8.5)
  * @abstract
  * Das Script darf kostenlos verwendet werden. Es müssen aber alle Copyright Hinweise erhalten bleiben.
  * Für einen einmaligen Betrag von 9,95 EUR erhalten Sie die Premium-Version. In der Premium-Version sind keine
@@ -62,7 +62,7 @@ if ($dueFeeds !== []) {
     $ctx = stream_context_create([
       'http' => [
         'timeout'    => 10,
-        'user_agent' => 'PHP-Space RSS-Reader/3.0 (+https://www.php-space.info/)',
+        'user_agent' => 'PHP-Space RSS-Reader/3.01 (+https://www.php-space.info/)',
       ],
     ]);
     $raw = @file_get_contents($feed['feed_url'], false, $ctx);

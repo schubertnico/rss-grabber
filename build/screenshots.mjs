@@ -5,7 +5,7 @@
  *   node build/screenshots.mjs [version]
  *
  * Ablage: Screenshots/v<version>/NN-seite.png
- * Version: Argument oder aus inc/config.php ($script_version), Fallback "3.0".
+ * Version: Argument oder aus inc/config.php ($script_version), Fallback "3.01".
  *
  * Benoetigt eine laufende App (BASE_URL, Default http://web) und den
  * Standard-Login admin/admin.
@@ -20,9 +20,9 @@ if (!ver) {
     try {
         const cfg = readFileSync('inc/config.php', 'utf8');
         const m = cfg.match(/\$script_version\s*=\s*'([^']+)'/);
-        ver = m ? m[1] : '3.0';
+        ver = m ? m[1] : '3.01';
     } catch {
-        ver = '3.0';
+        ver = '3.01';
     }
 }
 

@@ -37,7 +37,7 @@ erzeuge den zugehoerigen Git-Tag.
 ## Hinweise
 
 - Der Git-Tag folgt SemVer `vX.Y.Z` (aus der Version in `inc/config.php`
-  abgeleitet, z. B. `3.0` -> Tag `v3.0.0`). Der ZIP-Name nutzt die kuerzere
+  abgeleitet, z. B. `3.0` -> Tag `v3.0.0`, `3.01` -> Tag `v3.0.1`). Der ZIP-Name nutzt die kuerzere
   Anzeige-Version (z. B. `rss-grabber-v3.0.zip`). Soll eine andere Version
   verwendet werden, beim Aufruf ein Argument uebergeben: `/build-release 3.1`.
 - Das ZIP enthaelt eine fertige Verzeichnisstruktur unter `rss-grabber/`. Der

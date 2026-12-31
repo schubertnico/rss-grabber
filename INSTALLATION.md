@@ -1,10 +1,10 @@
-# Installationsanleitung – RSS Grabber free v3.0
+# Installationsanleitung – RSS Grabber free v3.01
 
-Diese Anleitung beschreibt die Installation der Version **3.0**. Sie ersetzt die
+Diese Anleitung beschreibt die Installation der Version **3.01**. Sie ersetzt die
 ältere `Installationsanleitung_2.00.pdf` (Version 2.0).
 
 > Dieselbe Anleitung liegt dem Paket als **bebildertes PDF** bei:
-> `Installationsanleitung_3.0.pdf`.
+> `Installationsanleitung_3.01.pdf`.
 
 ## 1. Voraussetzungen
 
@@ -19,7 +19,13 @@ Diese Anleitung beschreibt die Installation der Version **3.0**. Sie ersetzt die
 > Läuft auf dem Server eine ältere PHP-Version als 8.5, bricht die
 > Installationsroutine mit einem Hinweis ab.
 
-## 2. Das ist neu in der Version 3.0
+## 2. Das ist neu
+
+**Version 3.01:** Die Installationsroutine lässt vorhandene Feeds stehen. In der
+Version 3.0 löschte sie beim Umstieg von der Version 2.0 alle eingetragenen
+Feeds. Die drei Beispiel-Feeds trägt sie nur noch in eine leere Tabelle ein.
+
+**Version 3.0:**
 
 - **Anmeldung für den Verwaltungsbereich.** Feeds anlegen, bearbeiten, löschen
   und synchronisieren setzt eine Anmeldung voraus. Öffentlich erreichbar bleibt
@@ -61,8 +67,8 @@ das Formular aus:
 - **Einstellungen**: Feeds pro Lauf, Einträge pro Seite, max. Beschreibungslänge,
   ISO→UTF-8 (Standard: 1).
 
-Die Routine legt die Tabellen `feeds`, `feeds_post` und `admin` an, befüllt
-Beispiel-Feeds und erzeugt die Datei `inc/config.php`.
+Die Routine legt die Tabellen `feeds`, `feeds_post` und `admin` an, trägt bei
+leerer Feed-Tabelle drei Beispiel-Feeds ein und erzeugt die Datei `inc/config.php`.
 
 ### Schritt 5 – Install-Verzeichnis entfernen
 Löschen Sie nach erfolgreicher Installation das Verzeichnis `install/` vom
@@ -91,12 +97,16 @@ Ein Update ist kein Ersetzen einzelner Dateien:
    `java/prototype.js`, `java/jQuery.js` und `java/jquery-1.4.2.min.js` werden
    nicht mehr gebraucht und sollten vom Server gelöscht werden.
 4. **`install/` erneut aufrufen** und dieselben Datenbankdaten angeben.
-   Vorhandene Tabellen bleiben erhalten, die neue Tabelle `admin` kommt hinzu.
+   Ihre Feeds und Beiträge bleiben erhalten, die neue Tabelle `admin` kommt hinzu.
 5. **Datenbank auf `utf8mb4` umstellen**, falls sie noch auf `latin1` läuft.
    Neue Beiträge werden korrekt gespeichert; bereits falsch abgelegte Umlaute
    in alten Beiträgen werden dadurch nicht rückwirkend richtig. Wer den
    Altbestand nicht braucht, leert `feeds_post` und synchronisiert neu.
 6. **`install/` löschen** und das Standardpasswort ändern.
+
+**Von 3.0 auf 3.01:** Neue Dateien hochladen und die alten überschreiben, den
+Ordner `install/` dabei weglassen. `inc/config.php` und die Datenbank bleiben
+unverändert.
 
 ## 5. Nutzung
 
